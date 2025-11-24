@@ -1,0 +1,8 @@
+{
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true,
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#465c1c",
+        "activityBar.background": "#465c1c"
+    }
+}
